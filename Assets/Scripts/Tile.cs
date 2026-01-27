@@ -8,7 +8,7 @@ public class Tile : MonoBehaviour
     public float temperature;
     public bool hasPlant = false;
 
-    private float regenRate = 0.12f; // soil regeneration per step
+    private float regenRate = 0.05f; // soil regeneration per step
     private float soilDecay = 0.6f;  // soil lost per plant
 
     public void Plant()

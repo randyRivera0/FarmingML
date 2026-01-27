@@ -11,15 +11,16 @@ public class FarmerAgent : Agent
     public GameObject plantPrefab;
     private bool movedThisStep = false;
     public float plantLifetime = 10f;
+    public int maxStepsPerEpisode = 50;
 
     int x = 0;
     int y = 0;
 
     public override void OnEpisodeBegin()
     {
-        x = 0;
-        y = 0;
-        transform.position = new Vector3(x, y, 0);
+        // x = 0;
+        // y = 0;
+        // transform.position = new Vector3(x, y, 0);
     }
 
     public override void CollectObservations(VectorSensor sensor)
@@ -46,15 +47,18 @@ public class FarmerAgent : Agent
             Tile tile = grid.tiles[x, y];
             if (tile.CanPlant())
             {
-                AddReward(1f);
+                //AddReward(1f);
                 tile.Plant();
                 StartCoroutine(SpawnPlant(tile));
             }
             else
-                AddReward(-0.2f);
+                AddReward(-10f);
         }
 
         movedThisStep = false;
+
+    if (StepCount >= maxStepsPerEpisode)
+        EndEpisode();
     }
 
     private IEnumerator SpawnPlant(Tile tile)
