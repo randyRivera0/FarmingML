@@ -1,0 +1,49 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1769530764",
+        "python_version": "3.10.12 (main, Jul  5 2023, 18:54:27) [GCC 11.2.0]",
+        "command_line_arguments": "/home/gecko-mercenary/.local/share/mamba/envs/mlagents/bin/mlagents-learn Assets/ML-Agents/Config/ppo.yaml --run-id=farming_basic3 --resume",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.10.0+cu128",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1769530771"
+    },
+    "total": 7.590311804999146,
+    "count": 1,
+    "self": 0.005073601998446975,
+    "children": {
+        "run_training.setup": {
+            "total": 0.023236611999891466,
+            "count": 1,
+            "self": 0.023236611999891466
+        },
+        "TrainerController.start_learning": {
+            "total": 7.562001591000808,
+            "count": 1,
+            "self": 7.908899897302035e-05,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 7.559373542000685,
+                    "count": 1,
+                    "self": 7.559373542000685
+                },
+                "TrainerController._save_models": {
+                    "total": 0.0025489600011496805,
+                    "count": 1,
+                    "self": 2.0920000679325312e-05,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.002528040000470355,
+                            "count": 1,
+                            "self": 0.002528040000470355
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

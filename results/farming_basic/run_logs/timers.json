@@ -1,0 +1,54 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1769527447",
+        "python_version": "3.10.12 (main, Jul  5 2023, 18:54:27) [GCC 11.2.0]",
+        "command_line_arguments": "/home/gecko-mercenary/.local/share/mamba/envs/mlagents/bin/mlagents-learn Assets/ML-Agents/Config/ppo.yaml --run-id=farming_basic --resume",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.10.0+cu128",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1769527455"
+    },
+    "total": 8.54928032800035,
+    "count": 1,
+    "self": 0.005883304001145007,
+    "children": {
+        "run_training.setup": {
+            "total": 0.020702345999779936,
+            "count": 1,
+            "self": 0.020702345999779936
+        },
+        "TrainerController.start_learning": {
+            "total": 8.522694677999425,
+            "count": 1,
+            "self": 0.0001230529987878981,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 8.518516811999689,
+                    "count": 1,
+                    "self": 8.518516811999689
+                },
+                "trainer_threads": {
+                    "total": 1.3120006769895554e-06,
+                    "count": 1,
+                    "self": 1.3120006769895554e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 0.004053501000271353,
+                    "count": 1,
+                    "self": 2.8735000341839623e-05,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.004024765999929514,
+                            "count": 1,
+                            "self": 0.004024765999929514
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
